@@ -2695,16 +2695,31 @@ payload:
   - zsrhao.com
   - zyns.com
   - zzux.com
+  - domaintoday.com.au
+  - fileforum.com
+  - ibiblio.org
+  - simplenote.com
+  - skintone.google
+  - spring-plus.net
+  - statsig.com
+  - whylover.com
+  - wzyboy.im
+  - xihua.es
 
   # ============================================================
-  # 以下 205 条于 2026-12-04 从本列表移除
+  # 以下 195 条于 2026-12-04 从本列表移除
   # 移除依据：直连可通，且不比代理慢 2 秒以上
   #          （两轮独立测量；两轮冲突的加测第三轮取多数）
   # 恢复方法：删掉行首的 "# "，保持两个空格缩进即可
   # 提示：Final 切成 DIRECT 之后，这里的移除才会真正生效
+  # 补充（v33 吞吐复测）：原 A 组 189 条中有 10 条经两轮吞吐复测
+  #   确认直连不可用或明显更慢，已恢复为本列表活跃条目（走代理）：
+  #   domaintoday.com.au / fileforum.com / ibiblio.org / simplenote.com /
+  #   skintone.google / spring-plus.net / statsig.com / whylover.com /
+  #   wzyboy.im / xihua.es
   # ============================================================
   #
-  # --- A. 直连可通、不比代理慢（189 条） ---
+  # --- A. 直连可通、不比代理慢（179 条） ---
   # - 000aa.com
   # - 1bao.org
   # - 1password.com
@@ -2747,7 +2762,6 @@ payload:
   # - discordstatus.com
   # - disq.us
   # - dnsimple.com
-  # - domaintoday.com.au
   # - dwheeler.com
   # - dyndns.org
   # - ebony-beauty.com
@@ -2756,7 +2770,6 @@ payload:
   # - exblog.jp
   # - fastmail.com
   # - fc2.com
-  # - fileforum.com
   # - freevpn.nl
   # - freexinwen.com
   # - funami.tech
@@ -2775,7 +2788,6 @@ payload:
   # - hiwifi.com
   # - holymountaincn.com
   # - hrea.org
-  # - ibiblio.org
   # - iddddg.com
   # - idouga.com
   # - igotmail.com.tw
@@ -2842,17 +2854,13 @@ payload:
   # - shangfang.org
   # - shipcamouflage.com
   # - shkspr.mobi
-  # - simplenote.com
   # - sitebro.tw
-  # - skintone.google
   # - slaytizle.com
   # - slyip.com
   # - smarthide.com
   # - sogoo.org
   # - speedsmart.net
-  # - spring-plus.net
   # - spring.net
-  # - statsig.com
   # - strongwindpress.com
   # - successfn.com
   # - summify.com
@@ -2882,12 +2890,9 @@ payload:
   # - webtype.com
   # - wenweipo.com
   # - who.is
-  # - whylover.com
   # - wikimediafoundation.org
   # - wistia.com
-  # - wzyboy.im
   # - xclient.info
-  # - xihua.es
   # - xmonk.net
   # - yahoo.co.jp
   # - yong.hu
