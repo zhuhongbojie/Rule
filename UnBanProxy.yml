@@ -1,6 +1,5 @@
 payload:
   - bfikuncdn.com
-  - cz01.org
   - cz01.tv
   - cz233.com
   - czz9.com
@@ -10,16 +9,12 @@ payload:
   - czzy66.com
   - czzy77.com
   - czzy88.com
-  - czzy89.com
-  - czzymovie.com
   - ddys.art
   - ddys.info
   - ddys.wiki
   - girigirilove.com
   - ikunzyapi.com
   - kczybf.com
-  - kkzycdn.com
-  - koodomobile.ca
   - koodomobile.com
   - libfabu.com
   - libvio.app
@@ -27,10 +22,23 @@ payload:
   - libvio.mov
   - libvio.run
   - libviofabu.com
-  - ol.epicgames.com
-  - py1080p.com
   - rewards.hypixel.net
   - tracking-protection.cdn.mozilla.net
   - wogg.link
-  - wogg.xyz
-  - yanetflix.one
+
+  # ============================================================
+  # 以下 9 条于 2026-12-04 移除
+  # 恢复方法：删掉行首的 "# "，保持两个空格缩进
+  # ============================================================
+  # --- 代理出口 403、直连 200（方向写反，3 条）---
+  #     cz01.org / czzy89.com / czzymovie.com 直连需 4-5 秒，不算快
+  # - cz01.org
+  # - czzy89.com
+  # - czzymovie.com
+  # --- 两侧都不通（6 条）---
+  # - kkzycdn.com
+  # - koodomobile.ca
+  # - ol.epicgames.com
+  # - py1080p.com
+  # - wogg.xyz
+  # - yanetflix.one
