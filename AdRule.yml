@@ -3,16 +3,13 @@ payload:
   - 0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
   - 027dir.com
   - 036e.cn
-  - 0471fcw.com
   - 0575bbs.com
-  - 0597kk.com
   - 087tqb.cn
   - 09_19.supfree.net
   - 0kue3oryg.com
   - 0tqxca0k35.com
   - 1.21shebao.com
   - 1.aili.com
-  - 10000xing.cn
   - 10jqka-jq.com.cn
   - 114la.com
   - 123.sogou.com
@@ -54,7 +51,6 @@ payload:
   - 350.com
   - 360chou.com
   - 360in.com
-  - 360kuai.com
   - 360mads.com
   - 360os.com
   - 360shuke.com
@@ -73,26 +69,22 @@ payload:
   - 51240.com
   - 5166.info
   - 51link.com
-  - 51mitu.com
   - 51taifu.com
   - 51xuex.com.cn
   - 51yes.com
   - 52aoteman.com
   - 52pk.com
   - 52xiyou.com
-  - 53kf.com
   - 55.la
   - 555sq.com.cn
   - 5646.cn
   - 56fba.cn
-  - 58tg.com
   - 5ciu1dfk7.com
   - 5ircikobn.com
   - 5jzltt2nx.com
   - 5pub.com
   - 5qzone.net
   - 65362655721.edgeone.dev
-  - 6711.com
   - 6v4.work
   - 6v6.work
   - 7cbwus.cn
@@ -357,7 +349,6 @@ payload:
   - admgr.qingting.fm
   - admin.cooguo.com
   - admin.ninebox.cn
-  - admin5.com
   - admin6.com
   - adminer.com
   - admobile.top
@@ -947,10 +938,8 @@ payload:
   - baichuan.baidu.com
   - baidu.dsp.tansuotv.com
   - baidustatic.com
-  - baixing.com
   - bakbitionb.com
   - banner.cooguo.com
-  - bartender.cc
   - baycode.cn
   - bayescom.com
   - bbbazlp.cn
@@ -1010,12 +999,10 @@ payload:
   - bls-log.bj.baidubce.com
   - blsatl.shop
   - blzgeuuz.icu
-  - bobo.com
   - bokewin.cn
   - bolt.jebe.renren.com
   - boost-cmp.hismarttv.com
   - bootcdn.cn
-  - bootcss.com
   - box.pandora.xiaomi.com
   - bp.mobad.ijinshan.com
   - bpifiil.com
@@ -1081,7 +1068,6 @@ payload:
   - ca.w8.com.cn
   - cacaca.0571yy.com
   - cactus.jd.com
-  - cadxd.com
   - cal.meizu.com
   - cap.touclick.com
   - cards-css.iqiyi.com
@@ -1224,9 +1210,7 @@ payload:
   - cname-in-apport-stsdk.vivoglobal.com
   - cname-in-bom01-nginxpool03.vivoglobal.com
   - cname-sin01-stsdk09.vivoglobal.com
-  - cnnic.cn
   - cnnic.net
-  - cnnic.net.cn
   - cnuspider.yuanshen.com
   - cnzz.cn
   - co-album-api.vivoglobal.com
@@ -1620,7 +1604,6 @@ payload:
   - e.yuxyz.com
   - e7y5urpbs.com
   - eacash.streamplay.to
-  - earmasterchina.cn
   - easou.com
   - easyliao.com
   - easyrecoverychina.com
@@ -1631,7 +1614,6 @@ payload:
   - eco.taobao.com
   - edge.sharethis.com
   - edge.yunjiasu.com
-  - edgeone.app
   - ediuschina.com
   - eexlgyn.cn
   - ef-dongfeng.tanx.com
@@ -1906,7 +1888,6 @@ payload:
   - gtm.oasisfeng.com
   - gtreus.aliexpress.com
   - guangzhuiyuan.com
-  - guaranty.com.cn
   - guid.tpns.hk.tencent.com
   - guid.tpns.sh.tencent.com
   - guif-eu.coloros.com
@@ -1976,7 +1957,6 @@ payload:
   - hisearch-drcn.dt.dbankcloud.com
   - hisearch-dre.dt.dbankcloud.com
   - hisearch-drru.dt.dbankcloud.com
-  - histar.com
   - hivecn.cn
   - hjpqt.cn
   - hk-datareceiver.aki-game.net
@@ -2242,7 +2222,6 @@ payload:
   - inmobicdn.cn
   - inner-hw.huazirc.com
   - innohomeo.com
-  - inping.com
   - install.kugou.com
   - instreet.cn
   - int.dpool.sina.com.cn
@@ -2377,7 +2356,6 @@ payload:
   - jusha.com
   - juzi.cn
   - jwddpvu.cn
-  - jxdown.com
   - jy135.com
   - jyhengyi.cn
   - jzdwl4.cn
@@ -2387,7 +2365,6 @@ payload:
   - k8ljquba0t.com
   - ka1bsc6mm0.com
   - kad.gotokeep.com
-  - kajicam.com
   - kbae.qiqqh.cn
   - kbkb.bet
   - kde.qq.com
@@ -2714,7 +2691,6 @@ payload:
   - lrswl.com
   - lstat.youku.com
   - luciochen.cn
-  - ludashi.com
   - luimg.baidu.com
   - luping.net.cn
   - luyouxia.net
@@ -3126,7 +3102,6 @@ payload:
   - notice.game.xiaomi.com
   - notice.uchome.manyou.com
   - notify.sec.miui.com
-  - npm-compare.com
   - nrjzkj.cn
   - nryqr.cn
   - ns1.vicp.net
@@ -3137,7 +3112,6 @@ payload:
   - nsp-logservice-hiview-p06-dra.obs.ap-southeast-3.myhuaweicloud.com
   - nsp-logservice-hiview-p07-dra.obs.ap-southeast-3.myhuaweicloud.com
   - nsp-logservice-hiview-p08-dra.obs.ap-southeast-3.myhuaweicloud.com
-  - ntfsformac.cc
   - ntfsformac.cn
   - nuffnang.com.cn
   - nzl09251oa.com
@@ -3234,7 +3208,6 @@ payload:
   - ourl.cn
   - outlookliveonverification-dp52uq80y4cv.edgeone.dev
   - ouyaoxiazai.com
-  - overlay.top
   - oversea-nebula-in.heytapmobi.com
   - oversea-nebula-sg.heytapmobi.com
   - ovnrmvg.cn
@@ -3316,7 +3289,6 @@ payload:
   - pe23ekuk9.com
   - pengauto.cn
   - pepnsnq.cn
-  - pepsico.com.cn
   - pexnjio.cn
   - pfdth.cn
   - pfp.sina.com.cn
@@ -3385,10 +3357,8 @@ payload:
   - policy.jd.com
   - policy.video.iqiyi.com
   - policy.video.ptqy.gitv.tv
-  - polyfill-js.cn
   - pomerastiqa.top
   - pop.code.mytanwan.com
-  - pop800.com
   - popup.jointreport-switch.com
   - poro.58.com
   - port.sec.intl.miui.com
@@ -3458,7 +3428,6 @@ payload:
   - pypwxvo.cn
   - pzkrgcp.cn
   - q.baminw.com.cn
-  - q1.com
   - qapm.baidu.com
   - qappcenterv6.3g.qq.com
   - qawxpzm.cn
@@ -3758,7 +3727,6 @@ payload:
   - seeder.igetget.com
   - seen.hgo7r.cn
   - seiya.tantanapp.com
-  - sellfox.com
   - senbiaojita.com
   - senlog.cmpassport.com
   - sense-international.com
@@ -3914,7 +3882,6 @@ payload:
   - site-p2p-ads.tngdigital.com.my
   - site.cdnmaster.com
   - sjarvis.taobao.com
-  - sjds.net
   - sjh.baidu.com
   - sjj.jsyjwj.com
   - sjoy7rq.cn
@@ -3938,7 +3905,6 @@ payload:
   - sns-paopao.iqiyi.com
   - so.sina.cn
   - soa-vip-ssl.xunlei.com
-  - sobot.com
   - social-touch.com
   - sod.onelink.me
   - sofire.baidu.com
@@ -4189,7 +4155,6 @@ payload:
   - tianmu.mobi
   - tianshu.gtimg.cn
   - tiantiansoft.com
-  - tiexing.com
   - time.video.ptqy.gitv.tv
   - tingyun.com
   - tisszhb.cn
@@ -4596,7 +4561,6 @@ payload:
   - wanproxy.127.net
   - wap.wooboo.com.cn
   - warezkeeper.com
-  - wayrates.com
   - wbapp.mobile.sina.cn
   - wbclick.mobile.sina.cn
   - wbesryx.cn
@@ -4627,7 +4591,6 @@ payload:
   - wifiapi02.51y5.net
   - winads.cn
   - winbaicai.com
-  - winvvv.com
   - wiyun.com
   - wkanx.com
   - wl.hd.sohu.com
@@ -4766,7 +4729,6 @@ payload:
   - xuan5.com
   - xukou.net
   - xy.com
-  - xycdn.com
   - xyizgh.cn
   - y.da.hunantv.com
   - y.gwylm.com
@@ -4790,7 +4752,6 @@ payload:
   - yicha.cn
   - yihubaiying.com
   - yijifen.com
-  - yijirecovery.com
   - yinghuadongman.hl.cn
   - yingkebao.top
   - yingxiao.baidu.com
@@ -4902,8 +4863,60 @@ payload:
   - zyxyfy.com
   - zzisnvb.cn
   - zzjs2.firefang.cn
-  - zzrcz.com
   - zzy.mipujia.com
   - zzy1.mipujia.com
   - zzz-log-upload-os.hoyoverse.com
   - zzz-log-upload.mihoyo.com
+
+# ============================================================
+# 2026-12-04 解禁清单（误杀审查，共 40 条）
+#   来源：adrule-handoff-20261204 交接包，167 条候选逐条判定
+#   判据：直连可通 / 有实质内容 / 消费级站点 / 无广告·统计·推送·博彩·成人否决项
+#   明细：adrule-review-20261204/verdict.tsv（40 UNBLOCK / 127 KEEP / 0 HOLD）
+#
+#   这些条目原本把正常站点也 REJECT 掉了（本规则是 behavior: domain 后缀匹配，
+#   命中即进 Hijacking 组 → REJECT，浏览器直接「连接已重置」，换节点也没用）。
+#
+#   回滚方法：删掉下面每行行首的 "# " 两个字符，即可恢复为 payload 条目。
+#   注意回滚后顺序会落到文件末尾，若要求字典序请自行重排。
+# ============================================================
+#   - 0471fcw.com
+#   - 0597kk.com
+#   - 10000xing.cn
+#   - 360kuai.com
+#   - 51mitu.com
+#   - 53kf.com
+#   - 58tg.com
+#   - 6711.com
+#   - admin5.com
+#   - baixing.com
+#   - bartender.cc
+#   - bobo.com
+#   - bootcss.com
+#   - cadxd.com
+#   - cnnic.cn
+#   - cnnic.net.cn
+#   - earmasterchina.cn
+#   - edgeone.app
+#   - guaranty.com.cn
+#   - histar.com
+#   - inping.com
+#   - jxdown.com
+#   - kajicam.com
+#   - ludashi.com
+#   - npm-compare.com
+#   - ntfsformac.cc
+#   - overlay.top
+#   - pepsico.com.cn
+#   - polyfill-js.cn
+#   - pop800.com
+#   - q1.com
+#   - sellfox.com
+#   - sjds.net
+#   - sobot.com
+#   - tiexing.com
+#   - wayrates.com
+#   - winvvv.com
+#   - xycdn.com
+#   - yijirecovery.com
+#   - zzrcz.com
